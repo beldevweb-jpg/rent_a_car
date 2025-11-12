@@ -1,0 +1,11 @@
+{
+    "name": "RentACar",
+    "alias": "rentacar",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\RentACar\\Providers\\RentACarServiceProvider"
+    ],
+    "files": []
+}

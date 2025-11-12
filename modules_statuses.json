@@ -1,0 +1,9 @@
+{
+    "About": true,
+    "Booking": true,
+    "Contact": true,
+    "Core": true,
+    "RentACar": true,
+    "User": true,
+    "Usergroup": true
+}

@@ -1,0 +1,45 @@
+    #login {
+        background-color: #f9f9f9;
+        border-radius: 8px;
+        padding: 30px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    #login-box {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+    }
+
+    .form-control {
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        padding: 10px;
+    }
+
+    .form-control:focus {
+        border-color: #ff9500;
+        box-shadow: 0 0 5px rgba(255, 149, 0, 0.5);
+    }
+
+    .custom-btn {
+        background-color: #ff9500;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+    }
+
+    .custom-btn:hover {
+        background-color: #e68900;
+        cursor: pointer;
+    }
+
+    .text-center a {
+        color: #ff9500;
+        text-decoration: none;
+    }
+
+    .text-center a:hover {
+        text-decoration: underline;
+    }
